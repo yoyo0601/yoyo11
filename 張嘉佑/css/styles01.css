@@ -1,0 +1,502 @@
+/* 全局樣式 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    /* 設置背景圖片固定，不隨頁面滾動而滾動 */
+    background-attachment: fixed;
+    /* 設置背景顏色作為背景圖片加載時的填充顏色 */
+    background-color: #f0f0f0; /* 設置為您想要的背景顏色 */
+    /* 設置背景圖片在水平和垂直方向上居中 */
+    background-position: center center;
+    /* 設置背景圖片不重復 */
+    background-repeat: no-repeat;
+}
+
+/* 頁首 */
+header {
+    /* position: fixed; */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(20, 13, 20, 0.5);
+    padding: 10px 40px;
+    text-align: center;
+    z-index: 2;
+    transition: background-color 0.3s ease; /* 添加過渡效果 */
+}
+header:hover {
+    background-color: rgba(20, 13, 20, 0.8); /* 鼠標懸停時改變背景顏色 */
+}
+
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+
+}
+
+h2 {
+    width: 100%;
+   color: red;
+   margin-left: 20px; /* 添加左邊距 */
+}
+
+h2.text-center {
+
+    padding: 20px;
+    /* 添加一些內邊距 */
+}
+
+header h1 {
+    margin-left: 170px;
+
+}
+
+header h1 a {
+    color: white;
+    /* 更改鏈接顏色 */
+    text-decoration: none;
+    /* 移除下劃線 */
+}
+
+header h1 a:hover {
+    color: white;
+    /* 鼠標懸停時更改顏色 */
+}
+.breadcrumb {
+    margin-left: 20px; /* 添加左邊距 */
+    margin-bottom: 10px; /* 添加一些底部間距 */
+    text-align: center; /* 讓面包屑導航居中 */
+}
+
+h1 {
+    margin-left: 20px; /* 添加左邊距 */
+    text-align: center; /* 讓標題居中 */
+}
+
+/* ========================================== */
+/*               欄位數  排版使用              */
+/* ========================================= */
+/* 單欄 */
+.col-1,
+.col-2,
+.col-3,
+.col-4,
+.col-5,
+.col-6,
+.col-7,
+.col-8,
+.col-9,
+.col-10,
+.col-11,
+.col-12 {
+    padding: 10px;
+}
+
+.col-1 {
+    width: 8.333%;
+}
+
+.col-2 {
+    width: 16.666%;
+}
+
+.col-3 {
+    width: 25%;
+}
+
+.col-4 {
+    width: 33.33%;
+}
+
+.col-5 {
+    width: 41.666%;
+}
+
+.col-6 {
+    width: 50%;
+}
+
+.col-7 {
+    width: 58.333%;
+}
+
+.col-8 {
+    width: 66.6666%
+}
+
+.col-9 {
+    width: 75%;
+}
+
+.col-10 {
+    width: 83.333%;
+}
+
+.col-11 {
+    width: 91.6666%;
+}
+
+.col-12 {
+    width: 100%;
+    padding: 10px;
+}
+
+.image-description {
+    bottom: 10px;
+    /* 距離容器底部的距離 */
+    left: 0;
+    /* 從容器左側對齊 */
+    width: 100%;
+    /* 寬度填滿容器 */
+    margin: 0;
+    /* 移除默認的外邊距 */
+    color: black;
+    /* 文字颜色 */
+    padding: 5px;
+    /* 文字內邊距 */
+}
+
+
+.product-price {
+    font-size: 12px;
+    margin: 0;
+    /* 去除商品價格的外邊距 */
+    font-weight: bold;
+    /* 商品價格加粗 */
+    color: #FF0000;
+    /* 商品價格顏色，這裏使用紅色 */
+}
+
+img {
+    max-width: 50%; /* 圖像最大寬度為其容器的100% */
+    height: auto; /* 保持圖像的縱橫比例 */
+}
+
+
+
+
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 0px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 50px; 
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease; /* 添加過渡效果 */
+   
+}
+
+nav ul li a:hover {
+    color: black;
+}
+
+.search-box {
+    display: flex;
+    justify-content: flex-end;
+    width: auto;
+}
+
+.search-box .btn {
+    min-width: 100px;
+}
+
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+    /* 水平居中對齊 */
+}
+
+
+/* 輪播圖 */
+.carousel-caption {
+    position: absolute;
+    top: 200px;
+    right: 0;
+    margin-right: 200px;
+    left: auto;
+}
+
+.carousel-caption h5 {
+    font-size: 60px;
+    color: white;
+}
+
+.potta-one-regular {
+    font-family: "Potta One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.about-section {
+    text-align: center; /* 將整體居中 */
+    background-color: rgb(202, 199, 199);
+}
+
+.about-info {
+    display: inline-block; /* 讓 div 的寬度根據內容自動調整 */
+    text-align: left; /* 文字左對齊 */
+    
+}
+
+
+
+/* 頁腳 */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    height: 200px;
+    padding: 10px; /*上右下左*/
+}
+.container1{
+    width: 600px;
+    height: 200px;
+}
+.container {
+    max-width: 1170px;
+    width: 80%;
+    margin: auto;/*在不同裝置下都可以置中*/   
+    
+}
+.breadcrumb {
+    font-size: 16px;
+    color: #333;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb a:hover {
+    color: #0056b3;
+}
+
+.breadcrumb span {
+    color: black;
+}
+select {
+    /* 添加自定義背景顏色 */
+    background-color:  rgba(20, 13, 20, 0.5);
+
+    /* 添加自定義邊框圓角 */
+    border-radius: 4px;
+    /* 添加自定義內邊距 */
+    padding: 6px 12px;
+    /* 添加自定義字體大小 */
+    font-size: 14px;
+    /* 添加自定義寬度 */
+    width: 150px;
+    /* 添加自定義顏色 */
+    color: white;
+    /* 添加自定義光標樣式 */
+    cursor: pointer;
+}
+
+/* 自定義選項樣式 */
+option {
+    /* 添加自定義背景顏色 */
+    background-color:  white;
+    /* 添加自定義字體顏色 */
+    color: #495057;
+}
+
+/* ================================================= */
+
+
+
+
+#username, #password,  #fullname, #comfirm_password,#username2, #password2{
+  width: 200px;
+  height: 20px;
+  margin: 10px;
+  color: blue;
+}
+
+h5{
+  margin: 20px;
+  color: #a3a2a3;
+}
+
+h5:hover{
+  color: black;
+}
+
+
+
+.system_name{
+  /*定位對齊*/
+  position:relative;   
+  margin: auto;
+  top: 100px;
+  text-align:center; 
+}
+
+.submit{
+  color: white;  
+  background: blue;
+  width: 200px;
+  height: 30px;
+  margin: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 0px;
+}
+
+.submit:hover{
+  background: #1b90ba;
+}
+
+#container2{
+  visibility: hidden;   /*剛開始消失*/
+  height: 350px;
+}
+
+
+#copyright{
+  text-align: center;
+  color: #a3a2a3;
+  margin: -200px 0px 0px 0px;
+  font-size: 14px;
+}
+
+input{
+  padding: 5px;
+  border: none; 
+  border:solid 1px #ccc;
+  border-radius: 5px;
+}
+.login_page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login {
+    width: 500px; /* 設置登錄框的寬度 */
+    height: 300px;
+    padding: 20px;
+    background-color: #fff; /* 設置登錄框背景色 */
+    border-radius: 10px; /* 設置登錄框圓角 */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* 設置登錄框陰影 */
+}
+
+.signup {
+    width: 300px; /* 設置註冊框的寬度 */
+    padding: 20px;
+    background-color: #fff; /* 設置註冊框背景色 */
+    border-radius: 10px; /* 設置註冊框圓角 */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* 設置註冊框陰影 */
+}
+
+/* 隱藏註冊框 */
+.signup_page {
+    display: none;
+}
+
+/* 小屏幕下調整登錄框和註冊框的寬度 */
+@media (max-width: 768px) {
+    .login,
+    .signup {
+        width: 90%; /* 设置登录框和注册框在小屏幕下的宽度 */
+    }
+}
+
+.store-info-container {
+
+    height: 500px; /* 設置容器高度為300像素 */
+    border: 1px solid #ccc; /* 添加1像素粗細的灰色實線邊框 */
+    padding: 20px; /* 設置容器的內邊距為20像素 */
+    border-radius: 10px; /* 設置容器的邊框為10像素的圓角 */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); /* 添加一個輕微的陰影效果 */
+
+    display: flex; /* 使用 Flexbox 布局 */
+    justify-content: center; /* 水平居中對齊 */
+    align-items: center; /* 垂直居中對齊 */
+}
+
+.store-info-container {
+    height: 300px; /* 设置固定高度 */
+    overflow-y: auto; /* 添加垂直滾動條 */
+}
+.store-info-container::-webkit-scrollbar {
+    display: none; /* 隱藏滾動條 */
+}
+.store {
+    margin-bottom: 20px; /* 添加一些底部間距以分隔不同門市信息 */
+    padding: 20px; /* 添加內邊距以增加內容與邊框之間的間距 */
+    border-radius: 10px; /* 添加圓角邊框 */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.8); /* 添加陰影效果 */
+}
+.map-container {
+    margin-top: 20px; /* 距離上方內容的距離 */
+    margin-bottom: 20px; /* 距離下方內容的距離 */
+}
+#myBtn {
+    display: none; /* 默認情況下隱藏按鈕 */
+    position: fixed; /* 固定在頁面上的位置 */
+    bottom: 20px; /* 距離底部20像素 */
+    right: 30px; /* 距離右側30像素 */
+    z-index: 99; /* 設置在其他內容之上 */
+    border: none; /* 移除按鈕邊框 */
+    outline: none; /* 移除按鈕輪廓 */
+    background-color: red; /* 背景颜色 */
+    color: white; /* 文本颜色 */
+    cursor: pointer; /* 鼠標懸停時顯示指針 */
+    padding: 15px; /* 按鈕內邊距 */
+    border-radius: 10px; /* 按鈕圓角 */
+  }
+  
+  #myBtn:hover {
+    background-color: darkred; /* 鼠標懸停時的背景顏色 */
+  }
+  .login-title {
+    text-align: center; /* 將標題水平居中 */
+}
+.product {
+   
+    border: 1px solid #ccc; /* 外邊框 */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5); /* 陰影 */
+    border-radius: 8px; /* 圓角 */
+    padding: 10px;
+    margin-bottom: 20px;    
+}   
+.no-link-style {
+    text-decoration: none; /* 取消底線 */
+    color: inherit; /* 繼承父元素的文字顏色 */
+}
+button {
+    padding: 10px 20px;
+    font-size: 10px;
+    background-color: #758291;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  /* 按鈕懸停時的效果 */
+  button:hover {
+    background-color: #0056b3;
+  }
